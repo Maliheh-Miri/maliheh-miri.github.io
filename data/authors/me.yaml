@@ -2,17 +2,17 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
+  display: Maliheh Miri
+  given: Maliheh
+  family: Miri
   alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
-  pronouns: he/him
+  pronouns: ''
 postnominals:
   - PhD
   - MIEEE
 status:
-  icon: "☕️"
+  icon: ''
 role: Senior AI Research Scientist
 bio: |
   Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
@@ -31,7 +31,7 @@ links:
   - icon: brands/x
     url: https://x.com/example
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/MlhMri
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/example/
   - icon: academicons/google-scholar
