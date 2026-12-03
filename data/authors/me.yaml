@@ -1,116 +1,174 @@
+
 schema: hugoblox/author/v1
 slug: me
 is_owner: true
+
 name:
   display: Maliheh Miri
   given: Maliheh
   family: Miri
-  alternate: ''  # Example: 王伟
-  pronunciation: ''  # Example: Wáng Wěi
+  alternate: ''
+  pronunciation: ''
   pronouns: ''
+
 postnominals:
   - PhD
-  - MIEEE
+
 status:
   icon: ''
-role: Senior AI Research Scientist
+
+role: Researcher & Lecturer
+
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  I am a researcher in neural signal processing, with a PhD in
+  Electrical Engineering from Yazd University. My research focuses
+  on understanding brain function through EEG and MEG analysis,
+  graph signal processing, and data-driven modeling of neural
+  dynamics.
+
+  Previously, I was a visiting researcher at EPFL in Switzerland
+  and Lund University in Sweden, where I worked on brain state
+  characterization, graph learning, motor imagery decoding,
+  and brain fingerprinting.
 
 affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+  - name: University of Saravan
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
-    label: E-mail Me
-  - icon: brands/x
-    url: https://x.com/example
+    url: mailto:malihe.miri@gmail.com
+    label: Email
+
   - icon: brands/github
     url: https://github.com/MlhMri
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    label: GitHub
+
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://scholar.google.com/citations?user=kawu3wgAAAAJ
+    label: Google Scholar
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Neural Signal Processing
+  - Brain Function and Brain Network Modeling
+  - Graph Signal Processing and Graph Learning
+  - EEG and MEG Analysis
+  - Data-Driven Modeling of Neural Dynamics
+  - Statistical Pattern Recognition
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: PhD in Electrical Engineering (Communications)
+    institution: Yazd University, Iran
+    end: '2024-12-31'
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
-    button:
-      text: Download dissertation
-      url: /resume.pdf
-      icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+      Dissertation: Extraction of novel discriminative signatures
+      of brain activity using graph signal processing principles.
+
+      Supervisor: Dr. Vahid Abootalebi
+
+      Grade: Excellent (with honours)
+
+  - degree: MSc in Electrical Engineering (Communications)
+    institution: Yazd University, Iran
+    end: '2014-12-31'
+    summary: |
+      Thesis: Evaluation and improvement of sparse
+      representation-based methods in complex
+      classification problems.
+
+      Supervisor: Dr. M. T. Sadeghi
+
+      Grade: Excellent (with honours)
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Lecturer
+    org: University of Saravan, Iran
+    start: '2024-01-01'
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      Teaching Machine Learning, Digital Signal Processing,
+      Signals and Systems, Engineering Mathematics, and
+      English for Electrical Engineering.
+
+  - role: Visiting Researcher
+    org: EPFL, Geneva, Switzerland
+    start: '2023-01-01'
+    end: '2024-12-31'
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      Project: Eigenvector dynamic analysis of MEG data
+      for deriving spatiotemporal brain states.
+
+      Supervisor: Prof. Dimitri Van De Ville
+
+  - role: Visiting Researcher
+    org: Lund University, Sweden
+    start: '2022-01-01'
+    end: '2023-12-31'
+    summary: |
+      Department of Biomedical Engineering.
+
+      Project: EEG graph design using graph learning
+      for motor imagery decoding and subject identification.
+
+      Supervisor: Dr. Harry H. Behjat
+
+  - role: Lecturer
+    org: University of Saravan, Iran
+    start: '2015-01-01'
+    end: '2019-12-31'
+
+  - role: Research Assistant
+    org: Medical Image and Signal Processing Research Center, Iran
+    start: '2016-01-01'
+    end: '2017-12-31'
+    summary: |
+      Project: Separation of arteries and veins in retinal
+      fundus images using sparse representation.
 
 skills:
-  - name: Technical Skills
+  - name: Programming and Scientific Computing
     items:
+      - label: MATLAB
       - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
+
+  - name: Research Methods
     items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
+      - label: Graph Signal Processing
+      - label: Statistical Pattern Recognition
+      - label: EEG and MEG Analysis
+      - label: Biomedical Image Analysis
+
+  - name: Research Tools
+    items:
+      - label: LaTeX
+      - label: Overleaf
+      - label: GitHub
 
 languages:
-  - name: English
+  - name: Persian
     level: 5
     label: Native
-  - name: Spanish
+
+  - name: English
     level: 4
-    label: Fluent
+    label: Fluent (TOEFL iBT 101/120)
 
 awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
+  - title: Distinguished Graduate Researcher (PhD)
+    awarder: Yazd University
+    date: '2024-12-31'
+    icon: hero/trophy
+
+  - title: Second-Best Student Paper Award
+    awarder: 31st European Signal Processing Conference (EUSIPCO)
+    date: '2023-12-31'
+    summary: Helsinki, Finland
+    icon: hero/trophy
+
+  - title: Outstanding IEEE Student Branch Counselor Award
+    awarder: IEEE Iran Section
+    date: '2020-12-31'
+    icon: hero/trophy
+
+  - title: Distinguished Graduate Researcher (MSc)
+    awarder: Yazd University
+    date: '2014-12-31'
     icon: hero/trophy
